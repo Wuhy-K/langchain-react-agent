@@ -1,0 +1,12 @@
+data_path: data
+jobs_path: data/jobs.csv
+knowledge_path: data/knowledge
+
+chunk_size: 320
+chunk_overlap: 60
+separators: ["\n\n", "\n", "。", "；", "，", ".", " ", ""]
+
+top_k: 4
+recall_k: 8
+rrf_k: 60
+use_dense_if_available: true

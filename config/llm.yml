@@ -1,0 +1,18 @@
+# Default LLM endpoints. Environment variables in .env override these values.
+provider: deepseek
+temperature: 0.1
+max_retries: 1
+request_timeout: 60
+
+deepseek:
+  base_url: https://api.deepseek.com/v1
+  model: deepseek-chat
+
+openai:
+  base_url: https://api.openai.com/v1
+  model: gpt-4o-mini
+
+openai_compatible:
+  # Set LLM_BASE_URL and LLM_MODEL when using another OpenAI-compatible endpoint.
+  base_url: ""
+  model: ""

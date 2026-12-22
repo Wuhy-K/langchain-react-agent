@@ -1,0 +1,87 @@
+[
+  {
+    "id": "Q01",
+    "question": "长沙数据类实习最看重哪些技能？",
+    "expected_sources": ["DOC-长沙JD词频报告#"]
+  },
+  {
+    "id": "Q02",
+    "question": "R23 AI实习生的岗位要求是什么？",
+    "expected_sources": ["JD-R23#"]
+  },
+  {
+    "id": "Q03",
+    "question": "AI 方向岗位需要哪些能力？",
+    "expected_sources": ["JD-R07#", "JD-R18#", "JD-R20#", "JD-R22#", "JD-R23#"]
+  },
+  {
+    "id": "Q04",
+    "question": "油猴脚本有哪些禁投规则？",
+    "expected_sources": ["DOC-BOSS油猴脚本说明#"]
+  },
+  {
+    "id": "Q05",
+    "question": "数据分析项目应该怎么做？",
+    "expected_sources": ["DOC-求职定位与项目规划#"]
+  },
+  {
+    "id": "Q06",
+    "question": "经营分析实习生 R08 有什么要求？",
+    "expected_sources": ["JD-R08#"]
+  },
+  {
+    "id": "Q07",
+    "question": "大数据开发岗位需要什么技术栈？",
+    "expected_sources": ["JD-R02#", "JD-R15#"]
+  },
+  {
+    "id": "Q08",
+    "question": "简历上项目经历怎么写？",
+    "expected_sources": ["DOC-求职定位与项目规划#"]
+  },
+  {
+    "id": "Q09",
+    "question": "R22 AI后端开发实习生对 LangChain、RAG 和 Docker 有什么要求？",
+    "expected_sources": ["JD-R22#"]
+  },
+  {
+    "id": "Q10",
+    "question": "R18 智能体测试实习生需要哪些能力？",
+    "expected_sources": ["JD-R18#"]
+  },
+  {
+    "id": "Q11",
+    "question": "R07 AI技术实习生的工作职责是什么？",
+    "expected_sources": ["JD-R07#"]
+  },
+  {
+    "id": "Q12",
+    "question": "R02 大数据岗实习生需要掌握哪些数据库和调度工具？",
+    "expected_sources": ["JD-R02#"]
+  },
+  {
+    "id": "Q13",
+    "question": "AI 实习岗位对出勤和实习时长有什么要求？",
+    "expected_sources": ["JD-R07#", "JD-R18#", "JD-R20#", "JD-R22#", "JD-R23#"]
+  },
+  {
+    "id": "Q14",
+    "question": "数据分析岗位对 SQL、Excel 和 Python 的要求是什么？",
+    "expected_sources": ["JD-R01#", "JD-R03#", "JD-R04#", "JD-R08#", "JD-R09#"]
+  },
+  {
+    "id": "Q15",
+    "question": "求职者的求职方向和目标实习类型是什么？",
+    "expected_sources": ["DOC-求职定位与项目规划#"]
+  },
+  {
+    "id": "Q16",
+    "question": "长沙数据实习岗位有哪些方向，各有多少条？",
+    "expected_sources": ["DOC-长沙JD词频报告#"]
+  },
+  {
+    "id": "Q17",
+    "question": "数据处理实习生 R09 的工作内容和要求是什么？",
+    "expected_sources": ["JD-R09#"]
+  }
+]

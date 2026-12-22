@@ -1,0 +1,18 @@
+# Personal skill profile used by JD match analysis.
+name: 2028 届大数据专业求职者
+education: 西南林业大学 · 大数据专业 · 本科在读
+availability: 寒假可全职，开学后可远程或每周到岗延续
+skills:
+  - Python（含 Pandas）
+  - SQL
+  - Excel
+  - MySQL / 关系型数据库
+  - 数据清洗
+  - 指标体系 / 经营分析
+  - 分析报告 / 业务分析
+  - 统计学基础
+  - 报表 / 看板 / 可视化
+  - AI 工具使用（AIGC / Prompt）
+  - AI 项目经验（RAG / Agent）
+  - Agent / Vibe Coding
+  - Docker / Git
