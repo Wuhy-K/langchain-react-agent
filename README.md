@@ -4,7 +4,7 @@
 
 项目面向 AI 应用 / 大模型应用 / RAG 实习岗位，强调 **本地 CPU 可运行、离线可演示、引用可追溯、评测可复现**。
 
-作者 GitHub：[Wuhy-K](https://github.com/Wuhy-K)
+作者 GitHub：[Wuhy-K](https://github.com/Wuhy-K) ｜ 仓库地址：[Wuhy-K/langchain-react-agent](https://github.com/Wuhy-K/langchain-react-agent)
 
 ## 核心亮点
 
